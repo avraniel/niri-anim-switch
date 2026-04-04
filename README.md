@@ -2,7 +2,8 @@
 
 A beautiful GTK-based GUI application to easily switch and manage window animations for the [Niri Wayland compositor](https://github.com/YaLTeR/niri) with DMS Dank Material Shell support.
 
-![Preview](screenshots/preview.png)
+![Preview](screenshots/preview.png)<img width="1920" height="1080" alt="Screenshot from 2026-04-04 21-18-49" src="https://github.com/user-attachments/assets/11b6b908-1b52-43d9-a66a-46c412b377dd" />
+
 
 ## ✨ Features
 
